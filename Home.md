@@ -1,1 +1,2 @@
-Welcome to the PasaPalabra wiki!
+Pasapalabra
+[Features](https://github.com/nilarrus/PasaPalabra/wiki/Features-and-specs)
